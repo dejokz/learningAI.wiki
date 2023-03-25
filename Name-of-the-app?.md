@@ -1,0 +1,1 @@
+1. Come up with a name of the app
